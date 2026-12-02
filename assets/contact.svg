@@ -1,0 +1,20 @@
+<svg width="420" height="150" viewBox="0 0 420 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="150" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <circle cx="24" cy="24" r="4.5" fill="#10B981"/>
+  <text x="36" y="28" fill="#F0F6FC" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1">CONNECT &amp; COLLABORATE</text>
+  <line x1="20" y1="42" x2="400" y2="42" stroke="#21262D" stroke-width="1"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">
+    <text x="22" y="68" fill="#6E7681">email</text>
+    <text x="108" y="68" fill="#C9D1D9">rezaputrairawan1@gmail.com</text>
+
+    <text x="22" y="92" fill="#6E7681">linkedin</text>
+    <text x="108" y="92" fill="#58A6FF">in/reza-putra-irawan</text>
+
+    <text x="22" y="116" fill="#6E7681">website</text>
+    <text x="108" y="116" fill="#58A6FF">rezaputraporto.vercel.app</text>
+
+    <text x="22" y="138" fill="#6E7681">location</text>
+    <text x="108" y="138" fill="#C9D1D9">Sidoarjo, East Java, Indonesia</text>
+  </g>
+</svg>
