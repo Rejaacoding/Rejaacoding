@@ -1,16 +1,32 @@
-## Hi there 👋
+﻿<div align="center">
+  <img src="./assets/banner.svg" alt="Reza Putra Irawan Banner" width="100%" />
+</div>
 
-<!--
-**Rejaacoding/Rejaacoding** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+### about
+Network System Administrator & IT Infrastructure enthusiast from **SMK Telkom Sidoarjo** (TJAT). Focused on enterprise routing & switching, Linux server orchestration, cloud computing, and building clean, modern web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **[rezaputraporto.vercel.app](https://rezaputraporto.vercel.app/)** &nbsp;•&nbsp; ✉️ **rezaputrairawan1@gmail.com**
+
+---
+
+### core skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,docker,nginx,ansible,gcp,aws,ts,react,tailwind,nodejs,py,git,githubactions" alt="Tech Stack Icons" />
+</p>
+
+<div align="center">
+  <img src="./assets/stack.svg" alt="Tech Stack Terminal" width="100%" />
+</div>
+
+<br/>
+
+### Contribution Pacman
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rejaacoding/Rejaacoding/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rejaacoding/Rejaacoding/output/pacman-contribution-graph.svg" />
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Rejaacoding/Rejaacoding/output/pacman-contribution-graph-dark.svg" width="100%" />
+</picture>
