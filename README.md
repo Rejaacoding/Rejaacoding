@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner-v2.png" alt="Reja the coder" width="100%" />
+  <img src="./assets/banner-v3.png" alt="Reja the coder" width="100%" />
 </div>
 
 ### about
@@ -43,7 +43,7 @@ Im Software Engineer, Cloud & IT Infrastructure specialist focused on building s
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31eozqvo4d5y6ng57mv6g4jeitty&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31eozqvo4d5y6ng57mv6g4jeitty&cover_image=true&theme=default&show_offline=true&background_color=0d1117&interchange=false&bar_color=3fb950&bar_color_cover=false" alt="Spotify Status" width="100%" /></a>
+      <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31eozqvo4d5y6ng57mv6g4jeitty&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31eozqvo4d5y6ng57mv6g4jeitty&cover_image=true&theme=compact&show_offline=true&background_color=0d1117&interchange=false&bar_color=3fb950&bar_color_cover=false" alt="Spotify Status" width="100%" /></a>
     </td>
     <td width="50%" align="center" valign="middle">
       <img src="./assets/contact.svg" alt="Direct Channels" width="100%" />
