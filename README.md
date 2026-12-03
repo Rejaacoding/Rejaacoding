@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner-v3.png" alt="Reja the coder" width="100%" />
+  <img src="./assets/banner-v4.png" alt="Reja the coder" width="100%" />
 </div>
 
 ### about
@@ -35,7 +35,7 @@ Im Software Engineer, Cloud & IT Infrastructure specialist focused on building s
 <br/>
 
 <div align="center">
-  <img src="./assets/engineering-v2.svg" alt="Verified Engineering Tracks" width="100%" />
+  <img src="./assets/engineering-v3.svg" alt="Verified Engineering Tracks" width="100%" />
 </div>
 
 <br/>
@@ -43,7 +43,7 @@ Im Software Engineer, Cloud & IT Infrastructure specialist focused on building s
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31eozqvo4d5y6ng57mv6g4jeitty&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31eozqvo4d5y6ng57mv6g4jeitty&cover_image=true&theme=compact&show_offline=true&background_color=0d1117&interchange=false&bar_color=3fb950&bar_color_cover=false" alt="Spotify Status" width="100%" /></a>
+      <a href="https://music.youtube.com/"><img src="./assets/ytmusic.svg" alt="YouTube Music" width="100%" /></a>
     </td>
     <td width="50%" align="center" valign="middle">
       <img src="./assets/contact.svg" alt="Direct Channels" width="100%" />
